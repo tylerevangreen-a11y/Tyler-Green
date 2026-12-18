@@ -1,4 +1,6 @@
-coffeespot-reel/out/stills/
 node_modules/
-coffeespot-ad/out/
-coffeespot-reel/out/render.log
+
+# Rendered output (videos, posters, storyboards, stills, logs).
+# Re-create with `node render.cjs` in each project folder.
+# Renders from Dec 2026 are kept on the archive/renders-2026-12 branch.
+*/out/
